@@ -1,0 +1,65 @@
+name: Hardware compatibility test
+description: Share a test on Cardputer-Adv or another ESP32 board
+title: "[Hardware test]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Testing on other ESP32 boards is welcome. Please do not connect the
+        project directly to mains or exceed the verified ratings of your module.
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version or commit
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Exact ESP32 board and module
+      placeholder: "Board name, MCU, display, and keyboard (if applicable)"
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build result
+      options:
+        - Builds without changes
+        - Builds after board-specific changes
+        - Build failed
+        - Not tested
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Board-specific changes
+      description: Include PlatformIO environment, pins, and any code changes.
+      render: text
+  - type: textarea
+    id: checks
+    attributes:
+      label: Screens and functions tested
+      description: Include I2C detection, measurements, display, keyboard, SD, and NVS results.
+      placeholder: "List tested items and outcomes."
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference readings and observations
+      description: State which trusted meter or test method was used, if any.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Build or serial logs
+      description: Remove secrets and personal information.
+      render: shell
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I did not connect this project directly to mains.
+          required: true

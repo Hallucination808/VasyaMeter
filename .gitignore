@@ -1,0 +1,13 @@
+.pio/
+.vscode/
+
+# Local previews and unused concept artwork
+/dashboard-preview.png
+/photo_2026-12-04_09-01-34.jpg
+
+# Build artifacts and operating-system files
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
