@@ -2,6 +2,8 @@
 
 Open-source INA228 DC power meter firmware for the M5Stack Cardputer-Adv.
 
+[Руководство пользователя на русском языке](MANUAL_RU.md)
+
 ## Project status
 
 **Beta - first public version: `v0.1.0-beta.1`.**
